@@ -1,0 +1,2015 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HoneyLife RP</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="icon" type="image/png" href="LOGO-HONEY-LIFE-2K25_FINAL-OFICIAL.png">
+<base target="_blank">
+<base target="_blank">
+</head>
+<body>
+
+<div class="grid"></div>
+<canvas id="particles"></canvas>
+
+<!-- ========== NAVBAR ========== -->
+<nav>
+  <div class="logo-nav">
+    <img src="LOGO-HONEY-LIFE-2K25_FINAL-OFICIAL.png" alt="HoneyLife RP">
+  </div>
+  
+  <!-- Menú desktop (se oculta en móvil) -->
+  <div class="menu">
+    <a href="#inicio" class="nav-link active" data-section="inicio">Inicio</a>
+    <a href="#normativa" class="nav-link" data-section="normativa">Normativa</a>
+    <a href="#faq" class="nav-link" data-section="faq">FAQ</a>
+    <a href="#galeria" class="nav-link" data-section="galeria">Galería</a>
+    <a href="#guia" class="nav-link" data-section="guia">Guía</a>
+  </div>
+  
+  <button class="shop">🛒 Tienda</button>
+  
+  <!-- Botón hamburguesa (solo móvil) -->
+  <button class="hamburger" id="hamburgerBtn" aria-label="Menú">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Overlay oscuro del menú móvil -->
+<div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+<!-- Menú lateral móvil -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="mobileMenuClose">✕</button>
+  
+  <a href="#inicio" class="nav-link-mobile active" data-section="inicio">
+    <i class="fas fa-home"></i> Inicio
+  </a>
+  <a href="#normativa" class="nav-link-mobile" data-section="normativa">
+    <i class="fas fa-book"></i> Normativa
+  </a>
+  <a href="#faq" class="nav-link-mobile" data-section="faq">
+    <i class="fas fa-question-circle"></i> FAQ
+  </a>
+  <a href="#galeria" class="nav-link-mobile" data-section="galeria">
+    <i class="fas fa-images"></i> Galería
+  </a>
+  <a href="#guia" class="nav-link-mobile" data-section="guia">
+    <i class="fas fa-gamepad"></i> Guía
+  </a>
+  
+  <div class="mobile-menu-divider"></div>
+  
+  <a href="#" class="shop-mobile">
+    <i class="fas fa-shopping-cart"></i> Tienda
+  </a>
+</div>
+
+<!-- ========== SECCIÓN INICIO ========== -->
+<section id="inicio" class="content-section active-section">
+  <div class="hero">
+    <img src="ABEJA.png" class="mainLogo" alt="HoneyLife RP Logo">
+    <h1>CONECTATE AL <span>MEJOR</span><br>SERVIDOR DE FIVEM</h1>
+    <p>La experiencia de roleplay definitiva que estabas buscando</p>
+    <div class="buttons">
+      <a href="https://cfx.re/join/xj347g" class="connect" style="text-decoration: none; display: inline-flex; align-items: center;">CONECTARSE →</a>
+      <a href="https://discord.gg/7Mu2HpHCRe" target="_blank" class="discord"style="text-decoration: none; display: inline-flex; align-items: center;">💬 DISCORD</a>
+    </div>
+  </div>
+
+  <div class="features-section">
+    <h2 class="features-title">¿Por qué <span>HoneyLife RP</span>?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-coins"></i></div>
+        <h3>Economía Equilibrada</h3>
+        <p>Sistema económico realista sin inflación ni pay-to-win.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Staff Activo 24/7</h3>
+        <p>Tickets respondidos en minutos. Soporte real cuando lo necesitas.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-car"></i></div>
+        <h3>+500 Vehículos</h3>
+        <p>Coches, motos, aviones y barcos personalizados exclusivos.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-users"></i></div>
+        <h3>Facciones Activas</h3>
+        <p>Policía, EMS, mafias y bandas con roleplay serio.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-code"></i></div>
+        <h3>Scripts Propios</h3>
+        <p>Desarrollo exclusivo con scripts únicos que no encontrarás en otro servidor.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+        <h3>+120 FPS</h3>
+        <p>Servidor optimizado al máximo para la mejor experiencia.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-col footer-brand">
+        <img src="LOGO-HONEY-LIFE-2K25_FINAL-OFICIAL.png" alt="HoneyLife RP" class="footer-logo">
+        <p>La experiencia roleplay que estabas buscando.</p>
+      </div>
+      <div class="footer-col">
+        <h4>NAVEGACIÓN</h4>
+        <ul>
+          <li><a href="#inicio" class="footer-nav" data-section="inicio">Inicio</a></li>
+          <li><a href="#normativa" class="footer-nav" data-section="normativa">Normativa</a></li>
+          <li><a href="#faq" class="footer-nav" data-section="faq">FAQ</a></li>
+          <li><a href="#galeria" class="footer-nav" data-section="galeria">Galería</a></li>
+          <li><a href="#guia" class="footer-nav" data-section="guia">Guía de Inicio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>LEGAL</h4>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>REDES SOCIALES</h4>
+        <ul>
+          <li><a href="https://www.tiktok.com/@honeyliferp1"><i class="fab fa-tiktok"></i> Tiktok</a></li>
+          <li><a href="#"><i class="fas fa-store"></i> Tienda</a></li>
+          <li><a href="https://discord.gg/7Mu2HpHCRe"><i class="fab fa-discord"></i> Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 HoneyLife RP. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</section>
+
+<!-- ========== SECCIÓN NORMATIVA ========== -->
+<section id="normativa" class="content-section">
+  <div class="normativa-wrapper">
+
+    <!-- Sidebar izquierdo con flechas -->
+    <aside class="normativa-sidebar">
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Buscar...">
+      </div>
+
+      <nav class="sidebar-menu-flat">
+
+        <div class="menu-group">
+          <div class="menu-header" data-toggle="general">
+            <div class="menu-header-left">
+              <i class="fas fa-book"></i>
+              <span>GENERAL</span>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </div>
+          <ul class="submenu" id="submenu-general">
+            <li><a href="#" class="active-link norma-link" data-target="general-content">Normativa general</a></li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-header" data-toggle="ilegales">
+            <div class="menu-header-left">
+              <i class="fas fa-skull-crossbones"></i>
+              <span>ILEGALES</span>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </div>
+          <ul class="submenu" id="submenu-ilegales">
+            <li><a href="#" class="norma-link" data-target="ilegales-content">Normativa ilegal</a></li>
+            <li><a href="#" class="norma-link" data-target="organizaciones-content">Organizaciones criminales</a></li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-header" data-toggle="policia">
+            <div class="menu-header-left">
+              <i class="fas fa-shield-alt"></i>
+              <span>POLICÍA</span>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </div>
+          <ul class="submenu" id="submenu-policia">
+            <li><a href="#" class="norma-link" data-target="policia-content">Normativa policial</a></li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-header" data-toggle="ems">
+            <div class="menu-header-left">
+              <i class="fas fa-ambulance"></i>
+              <span>EMS</span>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </div>
+          <ul class="submenu" id="submenu-ems">
+            <li><a href="#" class="norma-link" data-target="ems-content">Normativa EMS</a></li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-header" data-toggle="tiendas">
+            <div class="menu-header-left">
+              <i class="fas fa-store"></i>
+              <span>TIENDAS Y LOCALES</span>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </div>
+          <ul class="submenu" id="submenu-tiendas">
+            <li><a href="#" class="norma-link" data-target="tiendas-content">Normativa locales</a></li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-header" data-toggle="mecanicos">
+            <div class="menu-header-left">
+              <i class="fas fa-wrench"></i>
+              <span>MECÁNICOS</span>
+            </div>
+            <i class="fas fa-chevron-right arrow"></i>
+          </div>
+          <ul class="submenu" id="submenu-mecanicos">
+            <li><a href="#" class="norma-link" data-target="mecanicos-content">Normativa mecánicos</a></li>
+          </ul>
+        </div>
+
+      </nav>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="normativa-main">
+      <!-- SECCIÓN: GENERAL -->
+      <div class="norma-content-section active-content" id="general-content">
+        <div class="info-bar">
+          <div class="update-info">
+            <i class="fas fa-clock"></i>
+            <span>Última actualización: 17 de mayo de 2026</span>
+          </div>
+          <a href="#" class="ver-cambios">
+            <i class="fas fa-history"></i> Ver cambios
+          </a>
+        </div>
+
+        <div class="page-header">
+          <div class="header-icon">📋</div>
+          <h1>Normativa general</h1>
+        </div>
+        <p class="header-subtitle">La normativa está sujeta a la única interpretación del staff.</p>
+
+        <hr class="divider">
+
+        <div class="norma-section">
+          <h2 class="section-heading">Jugadores Nuevos</h2>
+          <p>Los <strong>jugadores nuevos</strong> son especiales y cuentan con <strong>protección durante sus dos primeras horas en la ciudad</strong>. Durante ese tiempo:</p>
+          <ul class="norma-list">
+            <li><span class="highlight-no">No</span> pueden ser atracados.</li>
+            <li><span class="highlight-no">No</span> pueden ser estafados.</li>
+            <li><span class="highlight-no">No</span> pueden ser asesinados.</li>
+          </ul>
+          <p>Para identificarlos, puedes colocarte a un lado del jugador y presionar la tecla <strong>"Z"</strong>, nos dirá la cantidad de horas jugadas, en el caso que hayas iniciado un rol agresivo con ese jugador deberás anularlo.</p>
+          <p><strong>Respeta las normas y ayuda a que su experiencia sea positiva.</strong></p>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">1. In Character (IC) y Out Of Character (OOC)</h2>
+          <ul class="norma-list">
+            <li><strong>IC (In Character):</strong> Todo lo que sucede dentro del personaje. Debes actuar como si fueras tu personaje en todo momento.</li>
+            <li><strong>OOC (Out Of Character):</strong> Todo lo que sucede fuera del personaje. No uses información OOC para beneficiarte IC.</li>
+            <li>Está <span class="highlight-no">prohibido</span> mezclar información OOC con IC.</li>
+            <li>El uso de /ooc o /b debe ser exclusivamente para resolver dudas técnicas o reportar bugs.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">2. Valorar Vida</h2>
+          <p>Debes valorar la vida de tu personaje en todo momento. Actúa como lo harías en la vida real:</p>
+          <ul class="norma-list">
+            <li>Si tienes un arma en la cabeza, <span class="highlight-no">no</span> saques tu arma.</li>
+            <li>Si estás en una situación de desventaja numérica grave, ríndete.</li>
+            <li><span class="highlight-no">No</span> realices acciones suicidas sin motivo de rol previo.</li>
+            <li>El miedo debe ser interpretado correctamente ante situaciones de peligro extremo.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">3. Comandos principales</h2>
+          <div class="commands-grid">
+            <div class="command-card"><code>/me</code><p>Describe acciones de tu personaje</p></div>
+            <div class="command-card"><code>/do</code><p>Describe el entorno o situación</p></div>
+            <div class="command-card"><code>/try</code><p>Intenta una acción (aleatorio)</p></div>
+            <div class="command-card"><code>/ooc</code><p>Chat fuera de personaje</p></div>
+            <div class="command-card"><code>/report</code><p>Reporta a un jugador</p></div>
+            <div class="command-card"><code>/ayuda</code><p>Solicita ayuda del staff</p></div>
+          </div>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">4. Forzar Rol (Powergaming)</h2>
+          <p>Está <span class="highlight-no">estrictamente prohibido</span> forzar situaciones de rol:</p>
+          <ul class="norma-list">
+            <li><span class="highlight-no">No</span> robes vehículos sin rol previo en zonas seguras.</li>
+            <li><span class="highlight-no">No</span> mates sin motivo de rol válido.</li>
+            <li><span class="highlight-no">No</span> robes a jugadores en spawn o zonas seguras.</li>
+            <li><span class="highlight-no">No</span> uses /do para obligar acciones: <em>"/do te caes"</em>.</li>
+            <li>Respeta las respuestas de /try de otros jugadores.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">5. Evadir/Cortar Rol</h2>
+          <ul class="norma-list">
+            <li><span class="highlight-no">No</span> te desconectes durante un rol activo.</li>
+            <li><span class="highlight-no">No</span> uses /report para evadir una situación de rol.</li>
+            <li>Si debes salir urgentemente, avisa OOC y busca un cierre lógico del rol.</li>
+            <li>Desconectarse para evadir consecuencias será sancionado severamente.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">6. Intervenir en Roles ajenos</h2>
+          <ul class="norma-list">
+            <li><span class="highlight-no">No</span> intervengas en un rol que no te involucra directamente.</li>
+            <li>Si escuchas un tiroteo, puedes llamar a la policía pero <span class="highlight-no">no</span> intervengas físicamente sin motivo.</li>
+            <li>Respeta la zona de rol de otros jugadores.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">7. Interacción con los EMS</h2>
+          <ul class="norma-list">
+            <li>Respetar el trabajo de los EMS en todo momento.</li>
+            <li><span class="highlight-no">No</span> robes a un EMS mientras atiende.</li>
+            <li><span class="highlight-no">No</span> mates a un EMS sin motivo de rol extremo.</li>
+            <li>Espera a ser atendido pacientemente en el hospital.</li>
+            <li><span class="highlight-no">No</span> abuses del sistema de muerte (deathmatch).</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">8. Interpretación del Personaje</h2>
+          <ul class="norma-list">
+            <li>Mantén coherencia con la historia de tu personaje.</li>
+            <li>Si tu personaje es policía, actúa como tal. No abuses de tu posición.</li>
+            <li>El cambio de personalidad drástico sin motivo de rol está <span class="highlight-no">prohibido</span>.</li>
+            <li>Respeta el progreso de tu personaje: no pases de pobre a millonario en un día sin rol.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">9. Metagaming (MG)</h2>
+          <p>Usar información obtenida fuera del juego (Discord, stream, etc.) dentro del juego:</p>
+          <ul class="norma-list">
+            <li><span class="highlight-no">Prohibido</span> usar información de streams en vivo.</li>
+            <li><span class="highlight-no">Prohibido</span> compartir ubicaciones por Discord mientras juegas.</li>
+            <li><span class="highlight-no">Prohibido</span> usar información de foros o wikis sin haberla descubierto IC.</li>
+            <li>El metagaming es una de las faltas más graves y se sanciona con baneo.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">10. Powergaming (PG)</h2>
+          <p>Forzar acciones imposibles o abusar de mecánicas del juego:</p>
+          <ul class="norma-list">
+            <li><span class="highlight-no">No</span> realices acciones físicamente imposibles.</li>
+            <li><span class="highlight-no">No</span> abuses de animaciones para ventajas injustas.</li>
+            <li><span class="highlight-no">No</span> uses bugs o exploits del juego.</li>
+            <li>Todo debe tener una explicación lógica dentro del rol.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">11. Metakill (MK)</h2>
+          <ul class="norma-list">
+            <li><span class="highlight-no">Prohibido</span> matar a un jugador por información obtenida OOC.</li>
+            <li><span class="highlight-no">Prohibido</span> buscar venganza OOC dentro del juego.</li>
+            <li>Toda confrontación letal debe tener motivación 100% IC.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">12. Deathmatch (DM)</h2>
+          <p>Atacar o matar sin motivo de rol válido:</p>
+          <ul class="norma-list">
+            <li><span class="highlight-no">No</span> mates sin rol previo de al menos 3 interacciones.</li>
+            <li><span class="highlight-no">No</span> mates en zonas seguras (hospital, comisaría, mecánico).</li>
+            <li><span class="highlight-no">No</span> mates a la salida del hospital (revenge kill).</li>
+            <li>El DM será sancionado con baneo inmediato.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">13. Vehicle Deathmatch (VDM)</h2>
+          <ul class="norma-list">
+            <li><span class="highlight-no">Prohibido</span> usar vehículos como arma para atropellar intencionalmente.</li>
+            <li><span class="highlight-no">Prohibido</span> estrellar vehículos de forma intencional para dañar.</li>
+            <li>Los accidentes de tráfico deben ser interpretados como tal, no como ataques.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">14. Revenge Kill (RK)</h2>
+          <ul class="norma-list">
+            <li><span class="highlight-no">Prohibido</span> buscar venganza del jugador que te mató.</li>
+            <li>Al morir, tu personaje <strong>olvida los últimos 30 minutos</strong> de memoria.</li>
+            <li><span class="highlight-no">No</span> puedes recordar quién te mató ni por qué.</li>
+            <li>El RK es sancionado con baneo temporal.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">15. Zonas Seguras</h2>
+          <p>Las siguientes zonas son consideradas seguras y <span class="highlight-no">prohibido</span> realizar rol agresivo:</p>
+          <ul class="norma-list">
+            <li>🏥 <strong>Hospital Central</strong> y alrededores (50m)</li>
+            <li>🚔 <strong>Comisaría de Policía</strong> y alrededores (50m)</li>
+            <li>🔧 <strong>Talleres mecánicos oficiales</strong></li>
+            <li>🏢 <strong>Ayuntamiento</strong></li>
+            <li>🏦 <strong>Banco Central</strong> (interior)</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">16. Stream Sniping</h2>
+          <ul class="norma-list">
+            <li><span class="highlight-no">Prohibido</span> ver streams de jugadores del servidor mientras juegas.</li>
+            <li><span class="highlight-no">Prohibido</span> usar información de streams para interactuar IC.</li>
+            <li>Los streamers deben tener un delay mínimo de 3 minutos.</li>
+            <li>El stream sniping es considerado metagaming y se sanciona con baneo.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">17. Comportamiento Tóxico</h2>
+          <ul class="norma-list">
+            <li><span class="highlight-no">Prohibido</span> insultos OOC, discriminación o acoso.</li>
+            <li><span class="highlight-no">Prohibido</span> amenazas fuera del juego.</li>
+            <li>Mantén el respeto en todo momento, incluso en situaciones de rol hostil.</li>
+            <li>El staff se reserva el derecho de sancionar comportamientos tóxicos.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">Sanciones</h2>
+          <div class="sanciones-table">
+            <div class="sancion-row header">
+              <span>Falta</span>
+              <span>Primera vez</span>
+              <span>Reincidencia</span>
+            </div>
+            <div class="sancion-row"><span>Metagaming leve</span><span>Advertencia + jail 15min</span><span>Baneo 3 días</span></div>
+            <div class="sancion-row"><span>Metagaming grave</span><span>Baneo 7 días</span><span>Baneo permanente</span></div>
+            <div class="sancion-row"><span>Powergaming</span><span>Advertencia + jail 30min</span><span>Baneo 3 días</span></div>
+            <div class="sancion-row"><span>Deathmatch</span><span>Baneo 7 días</span><span>Baneo permanente</span></div>
+            <div class="sancion-row"><span>VDM</span><span>Jail 60min + advertencia</span><span>Baneo 5 días</span></div>
+            <div class="sancion-row"><span>Revenge Kill</span><span>Baneo 3 días</span><span>Baneo 14 días</span></div>
+            <div class="sancion-row"><span>Evadir rol</span><span>Baneo 7 días</span><span>Baneo permanente</span></div>
+            <div class="sancion-row"><span>Comportamiento tóxico</span><span>Advertencia</span><span>Baneo permanente</span></div>
+          </div>
+        </div>
+
+        <div class="norma-footer">
+          <p><i class="fas fa-exclamation-triangle"></i> El staff se reserva el derecho de modificar esta normativa en cualquier momento sin previo aviso.</p>
+          <p>Última revisión: 17 de mayo de 2026 | HoneyLife RP Staff</p>
+        </div>
+      </div>
+
+      <!-- SECCIÓN: ILEGALES -->
+      <div class="norma-content-section" id="ilegales-content">
+        <div class="info-bar">
+          <div class="update-info">
+            <i class="fas fa-clock"></i>
+            <span>Última actualización: 18 de mayo de 2026</span>
+          </div>
+          <a href="#" class="ver-cambios">
+            <i class="fas fa-history"></i> Ver cambios
+          </a>
+        </div>
+
+        <div class="page-header">
+          <div class="header-icon">💀</div>
+          <h1>Normativa Ilegal</h1>
+        </div>
+        <p class="header-subtitle">Reglas específicas para el rol ilegal y organizaciones criminales.</p>
+
+        <hr class="divider">
+
+        <div class="norma-section">
+          <h2 class="section-heading">1. Rol Agresivo</h2>
+          <p>Todo rol agresivo debe tener una <strong>justificación previa</strong>. No se permite el DM (Deathmatch) bajo ninguna circunstancia.</p>
+          <ul class="norma-list">
+            <li>Antes de cualquier acción agresiva (robo, secuestro, etc.) debe existir un <strong>rol previo mínimo de 10 minutos</strong>.</li>
+            <li><span class="highlight-no">No</span> puedes robar a alguien solo por "ganas" o "porque sí".</li>
+            <li>El robo a mano armada <span class="highlight-no">no</span> puede realizarse en zonas seguras.</li>
+            <li>Máximo <strong>2 robos por hora</strong> por persona.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">2. Secuestros</h2>
+          <ul class="norma-list">
+            <li>Un secuestro debe tener un <strong>motivo claro</strong> (extorsión, rescate, venganza IC).</li>
+            <li><span class="highlight-no">Prohibido</span> secuestrar sin rol previo de al menos 15 minutos.</li>
+            <li>El tiempo máximo de secuestro es de <strong>30 minutos reales</strong>.</li>
+            <li><span class="highlight-no">No</span> puedes secuestrar jugadores nuevos (menos de 2 horas).</li>
+            <li>Debes permitir que la víctima pueda rolear durante el secuestro.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">3. Atracos a Bancos y Tiendas</h2>
+          <ul class="norma-list">
+            <li>Mínimo <strong>3 participantes</strong> para atracar un banco.</li>
+            <li>Máximo <strong>1 atraco a banco cada 2 horas</strong> por organización.</li>
+            <li>Los rehenes deben ser tratados con respeto IC. <span class="highlight-no">No</span> abuses de ellos.</li>
+            <li>Si la policía negocia, debes responder de forma realista.</li>
+            <li><span class="highlight-no">Prohibido</span> usar rehenes como escudo humano de forma excesiva.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">4. Venta de Drogas</h2>
+          <ul class="norma-list">
+            <li>La venta de drogas debe ser <strong>discreta</strong>. No vendas en zonas seguras o frente a policías.</li>
+            <li><span class="highlight-no">Prohibido</span> vender drogas a jugadores nuevos.</li>
+            <li>El precio debe ser razonable y acorde a la economía del servidor.</li>
+            <li><span class="highlight-no">No</span> abuses de la mecánica de venta (spam).</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">5. Armas</h2>
+          <ul class="norma-list">
+            <li>Las armas deben obtenerse de forma <strong>IC</strong> (traficantes, mercado negro, etc.).</li>
+            <li><span class="highlight-no">Prohibido</span> portar armas de fuego sin licencia IC.</li>
+            <li>El uso de armas pesadas (rifles, escopetas) está <strong>restringido a organizaciones</strong>.</li>
+            <li><span class="highlight-no">No</span> puedes usar armas en zonas seguras.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">6. Lavado de Dinero</h2>
+          <ul class="norma-list">
+            <li>El dinero ilegal debe ser lavado a través de <strong>negocios legítimos</strong>.</li>
+            <li><span class="highlight-no">Prohibido</span> lavar dinero de forma inmediata o sin rol.</li>
+            <li>El staff puede investigar transacciones sospechosas.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">7. Zonas de Conflicto</h2>
+          <p>Las siguientes zonas son consideradas <strong>zonas calientes</strong> donde el rol agresivo es más flexible:</p>
+          <ul class="norma-list">
+            <li>🏚️ <strong>Barrios bajos</strong> — Rol de bandas permitido sin restricciones adicionales.</li>
+            <li>🌿 <strong>Zonas rurales</strong> — Tráfico de drogas y armas más frecuente.</li>
+            <li>🚢 <strong>Puerto</strong> — Contrabando y tráfico de armas.</li>
+          </ul>
+          <p><em>Nota: Aunque sean zonas calientes, las reglas de DM, VDM y RK siguen aplicando.</em></p>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">8. Corrupción Policial</h2>
+          <ul class="norma-list">
+            <li>La corrupción policial debe ser <strong>extremadamente discreta</strong>.</li>
+            <li><span class="highlight-no">Prohibido</span> sobornar a un policía OOC.</li>
+            <li>Si te descubren, enfrentarás sanciones severas IC y OOC.</li>
+            <li>El staff debe aprobar cualquier corrupción policial a gran escala.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">Sanciones Ilegales</h2>
+          <div class="sanciones-table">
+            <div class="sancion-row header">
+              <span>Falta</span>
+              <span>Primera vez</span>
+              <span>Reincidencia</span>
+            </div>
+            <div class="sancion-row"><span>DM ilegal</span><span>Baneo 14 días</span><span>Baneo permanente</span></div>
+            <div class="sancion-row"><span>Robo sin rol previo</span><span>Jail 60min + advertencia</span><span>Baneo 7 días</span></div>
+            <div class="sancion-row"><span>Secuestro abusivo</span><span>Baneo 7 días</span><span>Baneo 21 días</span></div>
+            <div class="sancion-row"><span>Venta de drogas OOC</span><span>Baneo permanente</span><span>—</span></div>
+            <div class="sancion-row"><span>Corrupción policial OOC</span><span>Baneo permanente</span><span>—</span></div>
+          </div>
+        </div>
+
+        <div class="norma-footer">
+          <p><i class="fas fa-exclamation-triangle"></i> El rol ilegal debe ser divertido para todos. Respeta a tus compañeros de rol.</p>
+          <p>Última revisión: 18 de mayo de 2026 | HoneyLife RP Staff</p>
+        </div>
+      </div>
+
+      <!-- SECCIÓN: ORGANIZACIONES CRIMINALES -->
+      <div class="norma-content-section" id="organizaciones-content">
+        <div class="info-bar">
+          <div class="update-info">
+            <i class="fas fa-clock"></i>
+            <span>Última actualización: 18 de mayo de 2026</span>
+          </div>
+          <a href="#" class="ver-cambios">
+            <i class="fas fa-history"></i> Ver cambios
+          </a>
+        </div>
+
+        <div class="page-header">
+          <div class="header-icon">🕴️</div>
+          <h1>Organizaciones Criminales</h1>
+        </div>
+        <p class="header-subtitle">Reglas para la creación y gestión de bandas, mafias y carteles.</p>
+
+        <hr class="divider">
+
+        <div class="norma-section">
+          <h2 class="section-heading">1. Creación de Organizaciones</h2>
+          <ul class="norma-list">
+            <li>Para crear una organización criminal, debes solicitarlo al staff con una <strong>propuesta detallada</strong>.</li>
+            <li>Mínimo <strong>5 miembros activos</strong> para formar una banda.</li>
+            <li>Mínimo <strong>8 miembros activos</strong> para formar una mafia o cartel.</li>
+            <li>Debes tener una <strong>historia coherente</strong> y un líder designado.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">2. Límites de Miembros</h2>
+          <ul class="norma-list">
+            <li><strong>Bandas:</strong> Máximo 10 miembros.</li>
+            <li><strong>Mafias:</strong> Máximo 15 miembros.</li>
+            <li><strong>Carteles:</strong> Máximo 20 miembros.</li>
+            <li>Los miembros deben estar <strong>activos</strong> (mínimo 10 horas semanales).</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">3. Guerras entre Bandas</h2>
+          <ul class="norma-list">
+            <li>Una guerra entre bandas debe ser <strong>declarada IC</strong> con motivo válido.</li>
+            <li>La declaración de guerra debe ser notificada al staff.</li>
+            <li>Durante una guerra, el <strong>DM está permitido</strong> solo entre las bandas involucradas.</li>
+            <li><span class="highlight-no">Prohibido</span> involucrar a civiles inocentes en la guerra.</li>
+            <li>Una guerra dura máximo <strong>3 días reales</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">4. Territorios</h2>
+          <ul class="norma-list">
+            <li>Cada organización puede reclamar <strong>1 territorio principal</strong>.</li>
+            <li>Los territorios deben ser defendidos de forma IC.</li>
+            <li><span class="highlight-no">Prohibido</span> reclamar zonas seguras como territorio.</li>
+            <li>El staff puede modificar los límites de territorios.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">5. Estructura Jerárquica</h2>
+          <ul class="norma-list">
+            <li>Cada organización debe tener una <strong>estructura clara</strong> (líder, sublíder, miembros).</li>
+            <li>El líder es responsable de las acciones de todos los miembros.</li>
+            <li>Los miembros nuevos deben pasar por un <strong>periodo de prueba</strong> de 1 semana.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">6. Alianzas y Traiciones</h2>
+          <ul class="norma-list">
+            <li>Las alianzas deben ser <strong>rolleadas IC</strong>.</li>
+            <li>Las traiciones están permitidas si hay <strong>motivo de rol</strong>.</li>
+            <li><span class="highlight-no">Prohibido</span> traicionar por motivos OOC.</li>
+            <li>Una traición debe tener consecuencias IC significativas.</li>
+          </ul>
+        </div>
+
+        <div class="norma-footer">
+          <p><i class="fas fa-exclamation-triangle"></i> Las organizaciones criminales enriquecen el servidor. Mantén el rol de calidad.</p>
+          <p>Última revisión: 18 de mayo de 2026 | HoneyLife RP Staff</p>
+        </div>
+      </div>
+
+      <!-- SECCIÓN: POLICÍA -->
+      <div class="norma-content-section" id="policia-content">
+        <div class="info-bar">
+          <div class="update-info">
+            <i class="fas fa-clock"></i>
+            <span>Última actualización: 19 de mayo de 2026</span>
+          </div>
+          <a href="#" class="ver-cambios">
+            <i class="fas fa-history"></i> Ver cambios
+          </a>
+        </div>
+
+        <div class="page-header">
+          <div class="header-icon">🚔</div>
+          <h1>Normativa Policial</h1>
+        </div>
+        <p class="header-subtitle">Reglas específicas para el desempeño de la Policía y facciones legales.</p>
+
+        <hr class="divider">
+
+        <div class="norma-section">
+          <h2 class="section-heading">1. Comportamiento del Policía</h2>
+          <p>Los agentes de policía deben mantener un <strong>comportamiento profesional</strong> en todo momento. Representan la ley y el orden en la ciudad.</p>
+          <ul class="norma-list">
+            <li><span class="highlight-no">Prohibido</span> abusar de la placa o del uniforme para beneficio personal.</li>
+            <li>Debes respetar los <strong>derechos de los detenidos</strong> en todo momento.</li>
+            <li>El uso de la fuerza debe ser <strong>proporcional</strong> a la amenaza.</li>
+            <li><span class="highlight-no">No</span> puedes confiscar bienes sin motivo legal válido.</li>
+            <li>Debes llevar un <strong>registro IC</strong> de todas tus acciones policiales.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">2. Detenciones y Registros</h2>
+          <ul class="norma-list">
+            <li>Una detención debe tener <strong>causa probable</strong> (testigo, evidencia, delito flagrante).</li>
+            <li>Antes de registrar a alguien, debes tener <strong>orden judicial</strong> o consentimiento.</li>
+            <li>En caso de delito flagrante, puedes registrar sin orden.</li>
+            <li><span class="highlight-no">Prohibido</span> cachear sin rol previo o justificación.</li>
+            <li>Debes informar al detenido del <strong>motivo de la detención</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">3. Uso de Armas de Fuego</h2>
+          <ul class="norma-list">
+            <li>El arma de fuego es <strong>último recurso</strong>. Intenta negociar primero.</li>
+            <li>Puedes disparar solo cuando tu vida o la de un civil está en <strong>peligro inminente</strong>.</li>
+            <li><span class="highlight-no">Prohibido</span> disparar a matar sin advertencia previa (salvo situaciones extremas).</li>
+            <li>El uso de armas pesadas está restringido a <strong>situaciones de alto riesgo</strong> (atracos a banco, terrorismo).</li>
+            <li>Debes rendir un <strong>informe IC</strong> por cada disparo realizado.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">4. Persecuciones</h2>
+          <ul class="norma-list">
+            <li>Una persecución debe iniciarse por un <strong>delito comprobado</strong> o sospecha razonable.</li>
+            <li><span class="highlight-no">Prohibido</span> perseguir por motivos personales o OOC.</li>
+            <li>En persecuciones de alta velocidad, prioriza la <strong>seguridad de civiles</strong>.</li>
+            <li>Puedes usar el PIT maneuver solo en <strong>zonas seguras</strong> y con autorización.</li>
+            <li>Si el fugitivo entra a una zona segura, <span class="highlight-no">no</span> continues la persecución armada.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">5. Interrogatorios</h2>
+          <ul class="norma-list">
+            <li>El tiempo máximo de detención preventiva es de <strong>30 minutos</strong>.</li>
+            <li>Debes permitir que el detenido contacte a un <strong>abogado IC</strong>.</li>
+            <li><span class="highlight-no">Prohibido</span> usar la fuerza física durante un interrogatorio.</li>
+            <li>Todo interrogatorio debe ser <strong>documentado IC</strong>.</li>
+            <li>Si no hay evidencia suficiente, debes liberar al detenido.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">6. Corrupción Policial</h2>
+          <p>La corrupción está <strong>permitida bajo estrictas condiciones</strong> y debe ser 100% IC:</p>
+          <ul class="norma-list">
+            <li>Debes tener una <strong>historia previa</strong> que justifique la corrupción.</li>
+            <li><span class="highlight-no">Prohibido</span> aceptar sobornos OOC o por Discord.</li>
+            <li>Si te descubren, enfrentarás <strong>consecuencias IC severas</strong> (despido, cárcel, etc.).</li>
+            <li>El staff debe ser notificado de cualquier corrupción a gran escala.</li>
+            <li>La corrupción excesiva o sin rol previo será sancionada OOC.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">7. Roles con Facciones Ilegales</h2>
+          <ul class="norma-list">
+            <li>La policía debe mantener una <strong>línea clara</strong> entre legal e ilegal.</li>
+            <li><span class="highlight-no">Prohibido</span> ser policía y criminal al mismo tiempo (sin rol de corrupción aprobado).</li>
+            <li>Los agentes encubiertos deben tener <strong>autorización del staff</strong>.</li>
+            <li>La infiltración en bandas debe ser <strong>realista y peligrosa</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">8. Comunicaciones</h2>
+          <ul class="norma-list">
+            <li>Usa el canal de radio policial (<strong>/r</strong>) para comunicaciones oficiales.</li>
+            <li><span class="highlight-no">Prohibido</span> compartir información policial con civiles sin autorización.</li>
+            <li>Las grabaciones de cámaras corporales deben ser <strong>guardadas IC</strong>.</li>
+            <li>El uso de códigos 10-4, 10-20, etc. es <strong>opcional pero recomendado</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">Sanciones Policiales</h2>
+          <div class="sanciones-table">
+            <div class="sancion-row header">
+              <span>Falta</span>
+              <span>Primera vez</span>
+              <span>Reincidencia</span>
+            </div>
+            <div class="sancion-row"><span>Abuso de autoridad</span><span>Advertencia + despido IC</span><span>Baneo 7 días</span></div>
+            <div class="sancion-row"><span>DM como policía</span><span>Baneo 14 días</span><span>Baneo permanente</span></div>
+            <div class="sancion-row"><span>Corrupción OOC</span><span>Baneo permanente</span><span>—</span></div>
+            <div class="sancion-row"><span>Filtrar información policial OOC</span><span>Baneo 21 días</span><span>Baneo permanente</span></div>
+            <div class="sancion-row"><span>Arresto ilegal</span><span>Jail 60min + advertencia</span><span>Baneo 7 días</span></div>
+          </div>
+        </div>
+
+        <div class="norma-footer">
+          <p><i class="fas fa-exclamation-triangle"></i> La policía es pilar del servidor. Mantén el rol de calidad.</p>
+          <p>Última revisión: 19 de mayo de 2026 | HoneyLife RP Staff</p>
+        </div>
+      </div>
+
+      <!-- SECCIÓN: EMS -->
+      <div class="norma-content-section" id="ems-content">
+        <div class="info-bar">
+          <div class="update-info">
+            <i class="fas fa-clock"></i>
+            <span>Última actualización: 19 de mayo de 2026</span>
+          </div>
+          <a href="#" class="ver-cambios">
+            <i class="fas fa-history"></i> Ver cambios
+          </a>
+        </div>
+
+        <div class="page-header">
+          <div class="header-icon">🚑</div>
+          <h1>Normativa EMS</h1>
+        </div>
+        <p class="header-subtitle">Reglas para el personal médico y servicios de emergencia.</p>
+
+        <hr class="divider">
+
+        <div class="norma-section">
+          <h2 class="section-heading">1. Prioridad de Vida</h2>
+          <p>El <strong>deber primordial</strong> del EMS es salvar vidas. Tu trabajo es prioritario sobre cualquier otro rol.</p>
+          <ul class="norma-list">
+            <li>Debes responder a <strong>todas las llamadas de emergencia</strong> que estén a tu alcance.</li>
+            <li>El tiempo de respuesta máximo es de <strong>5 minutos</strong> (IC).</li>
+            <li><span class="highlight-no">Prohibido</span> ignorar llamadas de emergencia por estar ocupado en rol personal.</li>
+            <li>La prioridad es: <strong>1. Policías heridos, 2. Civiles, 3. Criminales</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">2. Zona Segura del Hospital</h2>
+          <ul class="norma-list">
+            <li>El hospital y sus alrededores (50m) son <strong>zona segura absoluta</strong>.</li>
+            <li><span class="highlight-no">Prohibido</span> realizar rol agresivo dentro del hospital.</li>
+            <li><span class="highlight-no">Prohibido</span> robar o secuestrar dentro del hospital.</li>
+            <li>Si un criminal entra herido, debes <strong>atenderlo igual</strong> (jura hipocrática IC).</li>
+            <li>La policía puede entrar al hospital solo con <strong>orden judicial</strong> o delito flagrante.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">3. Atención a Pacientes</h2>
+          <ul class="norma-list">
+            <li>Debes realizar un <strong>diagnóstico IC</strong> antes de tratar (usa /me, /do).</li>
+            <li>El tiempo de tratamiento debe ser <strong>realista</strong> (no revivas en 10 segundos).</li>
+            <li><span class="highlight-no">Prohibido</span> curar a alguien sin rol médico previo.</li>
+            <li>Debes preguntar por <strong>alergias y condiciones previas</strong> (rol IC).</li>
+            <li>Los pacientes graves deben ser <strong>trasladados al hospital</strong>, no curados en la calle.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">4. Revivir Pacientes (RP de Muerte)</h2>
+          <ul class="norma-list">
+            <li>Un paciente que "muere" (respawn) <strong>olvida los últimos 30 minutos</strong> IC.</li>
+            <li><span class="highlight-no">Prohibido</span> recordar quién lo mató o cómo murió.</li>
+            <li>El EMS debe informar al paciente de su estado (amnesia, heridas, etc.).</li>
+            <li><span class="highlight-no">Prohibido</span> revivir a alguien en medio de un tiroteo activo.</li>
+            <li>Debes esperar a que la zona esté <strong>segura</strong> antes de atender.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">5. Secuestros y Amenazas al EMS</h2>
+          <ul class="norma-list">
+            <li><span class="highlight-no">Prohibido</span> secuestrar o amenazar al EMS para que cure a alguien.</li>
+            <li>Si te amenazan, debes <strong>valorar tu vida</strong> y cooperar bajo coerción.</li>
+            <li>Después del incidente, debes <strong>reportarlo a la policía IC</strong>.</li>
+            <li><span class="highlight-no">Prohibido</span> usar al EMS como rehén de forma recurrente.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">6. Vehículos de Emergencia</h2>
+          <ul class="norma-list">
+            <li>El uso de sirenas está <strong>permitido solo en emergencias reales</strong>.</li>
+            <li><span class="highlight-no">Prohibido</span> usar ambulancias para transporte personal.</li>
+            <li>En persecuciones, cede el paso a la policía.</li>
+            <li>El helicóptero médico requiere <strong>autorización del jefe de EMS</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">7. Confidencialidad Médica</h2>
+          <ul class="norma-list">
+            <li>La información del paciente es <strong>confidencial</strong> (HIPAA IC).</li>
+            <li><span class="highlight-no">Prohibido</span> compartir información médica con terceros sin consentimiento.</li>
+            <li>Solo puedes compartir información con la policía si hay <strong>orden judicial</strong>.</li>
+            <li>Los registros médicos deben ser <strong>guardados IC</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">8. Drogas y Sustancias</h2>
+          <ul class="norma-list">
+            <li>El EMS puede <strong>realizar pruebas de drogas</strong> con consentimiento o orden judicial.</li>
+            <li><span class="highlight-no">Prohibido</span> vender medicamentos ilegalmente.</li>
+            <li>Los opioides y sedantes deben ser <strong>controlados estrictamente</strong>.</li>
+            <li>El abuso de medicamentos por parte del EMS será sancionado severamente.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">9. Interacción con Policía</h2>
+          <ul class="norma-list">
+            <li>Coopera con la policía en <strong>escenas del crimen</strong>.</li>
+            <li>Proporciona información médica relevante para investigaciones.</li>
+            <li><span class="highlight-no">Prohibido</span> interferir en una investigación policial.</li>
+            <li>Si un policía está herido, prioriza su atención.</li>
+          </ul>
+        </div>
+
+        <div class="norma-section">
+          <h2 class="section-heading">Sanciones EMS</h2>
+          <div class="sanciones-table">
+            <div class="sancion-row header">
+              <span>Falta</span>
+              <span>Primera vez</span>
+              <span>Reincidencia</span>
+            </div>
+            <div class="sancion-row"><span>Ignorar llamada de emergencia</span><span>Advertencia</span><span>Despido IC + baneo 3 días</span></div>
+            <div class="sancion-row"><span>Curar sin rol médico</span><span>Advertencia + jail 30min</span><span>Baneo 5 días</span></div>
+            <div class="sancion-row"><span>Vender medicamentos ilegalmente</span><span>Baneo 14 días</span><span>Baneo permanente</span></div>
+            <div class="sancion-row"><span>Abuso de sirenas/vehículos</span><span>Advertencia</span><span>Despido IC</span></div>
+            <div class="sancion-row"><span>Filtrar información médica OOC</span><span>Baneo 14 días</span><span>Baneo permanente</span></div>
+          </div>
+        </div>
+
+        <div class="norma-footer">
+          <p><i class="fas fa-exclamation-triangle"></i> El EMS salva vidas. Tu rol es fundamental para el servidor.</p>
+          <p>Última revisión: 19 de mayo de 2026 | HoneyLife RP Staff</p>
+        </div>
+      </div>
+
+      <!-- SECCIÓN: TIENDAS -->
+        <div class="norma-content-section" id="tiendas-content">
+        <div class="info-bar">
+            <div class="update-info">
+            <i class="fas fa-clock"></i>
+            <span>Última actualización: 20 de mayo de 2026</span>
+            </div>
+            <a href="#" class="ver-cambios">
+            <i class="fas fa-history"></i> Ver cambios
+            </a>
+        </div>
+
+        <div class="page-header">
+            <div class="header-icon">🏪</div>
+            <h1>Normativa de Locales y Tiendas</h1>
+        </div>
+        <p class="header-subtitle">Reglas para la gestión, operación y roleplay en establecimientos comerciales.</p>
+
+        <hr class="divider">
+
+        <div class="norma-section">
+            <h2 class="section-heading">1. Apertura y Gestión de Locales</h2>
+            <p>Para abrir un local comercial en la ciudad, debes seguir el <strong>proceso de solicitud oficial</strong> ante el ayuntamiento o staff del servidor.</p>
+            <ul class="norma-list">
+            <li>Debes tener un <strong>mínimo de 20 horas jugadas</strong> para solicitar un local.</li>
+            <li>El local debe tener un <strong>nombre coherente</strong> con el tipo de negocio.</li>
+            <li>Está <span class="highlight-no">prohibido</span> abrir locales sin autorización previa del staff.</li>
+            <li>El dueño del local es <strong>responsable</strong> de las acciones de sus empleados.</li>
+            <li>Los locales inactivos por más de <strong>7 días reales</strong> pueden ser reasignados.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">2. Tipos de Locales Permitidos</h2>
+            <ul class="norma-list">
+            <li><strong>Tiendas 24/7:</strong> Venta de productos básicos, comida y bebidas.</li>
+            <li><strong>Talleres mecánicos:</strong> Reparación y personalización de vehículos (requiere normativa específica de mecánicos).</li>
+            <li><strong>Restaurantes y bares:</strong> Venta de alimentos y bebidas alcohólicas.</li>
+            <li><strong>Tiendas de ropa:</strong> Venta de indumentaria y accesorios.</li>
+            <li><strong>Armerías:</strong> Venta de armas blancas y licencias (requiere permiso especial).</li>
+            <li><strong>Tiendas de electrónica:</strong> Venta de dispositivos y gadgets.</li>
+            <li><strong>Gasolineras:</strong> Venta de combustible y productos automotrices.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">3. Precios y Economía</h2>
+            <p>Los precios deben ser <strong>realistas y acordes a la economía del servidor</strong>. No se permite la especulación excesiva.</p>
+            <ul class="norma-list">
+            <li>Los precios deben estar <strong>visibles para los clientes</strong> (usa /do o menús).</li>
+            <li>Está <span class="highlight-no">prohibido</span> vender productos a precios absurdamente altos o bajos.</li>
+            <li>El staff puede intervenir si detecta <strong>manipulación de precios</strong>.</li>
+            <li>Los descuentos y promociones deben ser <strong>justificados IC</strong>.</li>
+            <li>Está <span class="highlight-no">prohibido</span> vender productos ilegales desde locales legales sin rol previo aprobado.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">4. Empleados y Contratación</h2>
+            <ul class="norma-list">
+            <li>Los empleados deben ser <strong>contratados IC</strong> con un proceso de entrevista o prueba.</li>
+            <li>El dueño debe llevar un <strong>registro IC</strong> de sus empleados (nombre, horario, salario).</li>
+            <li>Está <span class="highlight-no">prohibido</span> contratar a jugadores nuevos (menos de 5 horas) sin supervisión.</li>
+            <li>Los empleados deben cumplir con sus <strong>horarios establecidos IC</strong>.</li>
+            <li>El despido de un empleado debe tener <strong>motivo válido IC</strong> y notificación previa.</li>
+            <li>Máximo <strong>5 empleados</strong> por local (puede variar según el tipo de negocio).</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">5. Horarios de Apertura</h2>
+            <ul class="norma-list">
+            <li>Los locales deben tener <strong>horarios coherentes</strong> con el tipo de negocio.</li>
+            <li>Las tiendas 24/7 pueden estar abiertas las <strong>24 horas</strong> (con turnos de empleados).</li>
+            <li>Restaurantes y bares: <strong>6:00 - 2:00</strong> (hora del servidor).</li>
+            <li>Talleres mecánicos: <strong>8:00 - 20:00</strong> (hora del servidor).</li>
+            <li>Está <span class="highlight-no">prohibido</span> forzar la apertura de un local sin empleados presentes.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">6. Roleplay en el Local</h2>
+            <p>El roleplay dentro de los locales debe ser <strong>realista y de calidad</strong>. No se permiten interacciones mínimas o sin sentido.</p>
+            <ul class="norma-list">
+            <li>Los empleados deben <strong>atender a los clientes</strong> con roleplay completo (saludo, consulta, cobro, despedida).</li>
+            <li>Está <span class="highlight-no">prohibido</span> vender productos sin roleplay de interacción.</li>
+            <li>Los clientes deben <strong>pagar antes de recibir</strong> el producto (a menos que sea crédito IC aprobado).</li>
+            <li>El dueño puede <strong>negar el servicio</strong> a clientes problemáticos con motivo IC válido.</li>
+            <li>Está <span class="highlight-no">prohibido</span> usar el local como zona segura o refugio de rol agresivo.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">7. Robos y Atracos a Locales</h2>
+            <ul class="norma-list">
+            <li>Los robos a locales deben tener un <strong>rol previo mínimo de 10 minutos</strong>.</li>
+            <li>Máximo <strong>1 robo por local cada 2 horas</strong> reales.</li>
+            <li>Está <span class="highlight-no">prohibido</span> robar a un local sin empleados presentes (no hay interacción).</li>
+            <li>Los empleados deben <strong>valorar su vida</strong> y cooperar bajo amenaza.</li>
+            <li>Está <span class="highlight-no">prohibido</span> matar empleados sin motivo de rol extremo (DM).</li>
+            <li>El botín máximo por robo es de <strong>$5,000</strong> (puede variar según el local).</li>
+            <li>Después de un robo, los empleados deben <strong>llamar a la policía IC</strong>.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">8. Extorsión y Protección</h2>
+            <ul class="norma-list">
+            <li>La extorsión a locales debe ser <strong>100% IC</strong> y con rol previo.</li>
+            <li>Está <span class="highlight-no">prohibido</span> extorsionar sin desarrollo de personaje criminal previo.</li>
+            <li>El monto de la extorsión debe ser <strong>razonable</strong> (máximo 20% de las ganancias diarias).</li>
+            <li>Los dueños pueden <strong>negociar o rechazar</strong> la extorsión, aceptando las consecuencias IC.</li>
+            <li>Está <span class="highlight-no">prohibido</span> destruir el local o matar al dueño por rechazar la extorsión sin rol previo.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">9. Alquiler y Propiedad</h2>
+            <ul class="norma-list">
+            <li>Los locales pueden ser <strong>comprados o alquilados</strong> a través del ayuntamiento IC.</li>
+            <li>El precio de alquiler mensual es de <strong>$10,000 - $50,000</strong> según la zona.</li>
+            <li>Está <span class="highlight-no">prohibido</span> subalquilar un local sin autorización del ayuntamiento.</li>
+            <li>El dueño puede <strong>vender su local</strong> a otro jugador con aprobación del staff.</li>
+            <li>Los locales en <strong>zonas premium</strong> (centro de la ciudad) tienen costos más altos.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">10. Publicidad y Marketing</h2>
+            <ul class="norma-list">
+            <li>La publicidad del local debe ser <strong>realista IC</strong> (volantes, anuncios en radio, redes IC).</li>
+            <li>Está <span class="highlight-no">prohibido</span> usar OOC (Discord, chat global) para promocionar el local.</li>
+            <li>Los letreros y decoraciones del local deben ser <strong>aprobados por el staff</strong>.</li>
+            <li>Está <span class="highlight-no">prohibido</span> publicidad engañosa o que prometa productos que no se venden.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">11. Sanciones</h2>
+            <div class="sanciones-table">
+            <div class="sancion-row header">
+                <span>Falta</span>
+                <span>Primera vez</span>
+                <span>Reincidencia</span>
+            </div>
+            <div class="sancion-row"><span>Abrir local sin autorización</span><span>Cierre inmediato + jail 30min</span><span>Baneo 3 días</span></div>
+            <div class="sancion-row"><span>Manipulación de precios</span><span>Advertencia + ajuste forzado</span><span>Cierre temporal 24h</span></div>
+            <div class="sancion-row"><span>Venta de productos ilegales</span><span>Cierre 48h + jail 60min</span><span>Baneo 7 días</span></div>
+            <div class="sancion-row"><span>Abandono del local (>7 días)</span><span>Reasignación del local</span><span>—</span></div>
+            <div class="sancion-row"><span>Usar local como zona segura</span><span>Advertencia</span><span>Cierre 24h</span></div>
+            <div class="sancion-row"><span>Publicidad OOC</span><span>Advertencia</span><span>Jail 30min</span></div>
+            <div class="sancion-row"><span>Robo sin rol previo</span><span>Jail 60min + advertencia</span><span>Baneo 7 días</span></div>
+            <div class="sancion-row"><span>Extorsión excesiva o OOC</span><span>Baneo 7 días</span><span>Baneo 21 días</span></div>
+            </div>
+        </div>
+
+        <div class="norma-footer">
+            <p><i class="fas fa-exclamation-triangle"></i> El comercio enriquece la ciudad. Mantén el rol de calidad en tus transacciones.</p>
+            <p>Última revisión: 20 de mayo de 2026 | HoneyLife RP Staff</p>
+        </div>
+        </div>
+
+      <!-- SECCIÓN: MECÁNICOS -->
+        <div class="norma-content-section" id="mecanicos-content">
+        <div class="info-bar">
+            <div class="update-info">
+            <i class="fas fa-clock"></i>
+            <span>Última actualización: 20 de mayo de 2026</span>
+            </div>
+            <a href="#" class="ver-cambios">
+            <i class="fas fa-history"></i> Ver cambios
+            </a>
+        </div>
+
+        <div class="page-header">
+            <div class="header-icon">🔧</div>
+            <h1>Normativa de Mecánicos</h1>
+        </div>
+        <p class="header-subtitle">Reglas para talleres mecánicos, personal de servicio y reparación de vehículos.</p>
+
+        <hr class="divider">
+
+        <div class="norma-section">
+            <h2 class="section-heading">1. Requisitos para Ser Mecánico</h2>
+            <p>El trabajo de mecánico es una <strong>facción oficial</strong> del servidor. Para formar parte debes cumplir ciertos requisitos y seguir un proceso de solicitud.</p>
+            <ul class="norma-list">
+            <li>Mínimo <strong>30 horas jugadas</strong> en el servidor.</li>
+            <li>Conocimiento básico de <strong>mecánica de vehículos IC</strong> (no necesitas saber de mecánica real).</li>
+            <li>Debes solicitar la plaza a través del <strong>ayuntamiento o Discord oficial</strong>.</li>
+            <li>Está <span class="highlight-no">prohibido</span> ejercer como mecánico sin ser miembro oficial de la facción.</li>
+            <li>Los mecánicos deben llevar el <strong>uniforme oficial</strong> durante su turno.</li>
+            <li>El uso de /me debe ser <strong>frecuente y detallado</strong> durante reparaciones.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">2. Estructura Jerárquica</h2>
+            <ul class="norma-list">
+            <li><strong>Jefe de Taller:</strong> Responsable total del taller, contrataciones, despidos y conflictos.</li>
+            <li><strong>Subjefe:</strong> Supervisa el trabajo diario y sustituye al jefe en su ausencia.</li>
+            <li><strong>Mecánico Senior:</strong> Reparaciones complejas, modificaciones y personalización avanzada.</li>
+            <li><strong>Mecánico Junior:</strong> Reparaciones básicas, mantenimiento y limpieza.</li>
+            <li><strong>Aprendiz:</strong> En periodo de prueba (1 semana), solo asiste y aprende.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">3. Servicios Permitidos</h2>
+            <ul class="norma-list">
+            <li><strong>Reparación mecánica:</strong> Motor, transmisión, frenos, suspensión.</li>
+            <li><strong>Reparación de carrocería:</strong> Abolladuras, pintura, piezas dañadas.</li>
+            <li><strong>Cambio de neumáticos:</strong> Reparación de pinchazos, cambio de ruedas.</li>
+            <li><strong>Tuneo básico:</strong> Cambio de color legal, llantas, luces.</li>
+            <li><strong>Desvare y grúa:</strong> Traslado de vehículos accidentados o abandonados.</li>
+            <li><strong>ITV / Inspección técnica:</strong> Revisión obligatoria para ciertos vehículos.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">4. Servicios Prohibidos</h2>
+            <ul class="norma-list">
+            <li>Está <span class="highlight-no">prohibido</span> instalar <strong>modificaciones ilegales</strong> (nitro, blindaje militar, armas ocultas).</li>
+            <li>Está <span class="highlight-no">prohibido</span> reparar vehículos <strong>robados sin notificar a la policía</strong>.</li>
+            <li>Está <span class="highlight-no">prohibido</span> duplicar llaves de vehículos sin autorización del dueño.</li>
+            <li>Está <span class="highlight-no">prohibido</span> instalar <strong>rastreadores GPS</strong> sin consentimiento del propietario.</li>
+            <li>Está <span class="highlight-no">prohibido</span> desguazar vehículos oficiales (policía, EMS, ayuntamiento).</li>
+            <li>Está <span class="highlight-no">prohibido</span> modificar la matrícula o número de serie de un vehículo.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">5. Precios y Tarifas Oficiales</h2>
+            <p>Los precios deben ser <strong>realistas y acordes a la economía del servidor</strong>. El staff puede ajustar tarifas si detecta abuso.</p>
+            <ul class="norma-list">
+            <li><strong>Reparación leve:</strong> $500 - $1,500 (abolladuras, pinchazos, luces).</li>
+            <li><strong>Reparación media:</strong> $1,500 - $5,000 (motor dañado, transmisión, frenos).</li>
+            <li><strong>Reparación grave:</strong> $5,000 - $15,000 (motor destruido, chasis, explosión).</li>
+            <li><strong>Pintura básica:</strong> $2,000 - $5,000 (color sólido).</li>
+            <li><strong>Pintura premium / metalizado:</strong> $5,000 - $12,000.</li>
+            <li><strong>Cambio de llantas:</strong> $1,000 - $3,000 por rueda.</li>
+            <li><strong>Servicio de grúa:</strong> $800 - $2,500 según distancia.</li>
+            <li><strong>ITV / Inspección:</strong> $1,500.</li>
+            <li>Está <span class="highlight-no">prohibido</span> cobrar por fuera de estos rangos sin justificación IC.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">6. Proceso de Reparación (Roleplay)</h2>
+            <p>Toda reparación debe incluir <strong>roleplay detallado</strong> usando /me y /do. No se permiten reparaciones instantáneas.</p>
+            <ul class="norma-list">
+            <li>Debes realizar un <strong>diagnóstico IC</strong> antes de reparar (/do El motor presenta daños por colisión).</li>
+            <li>Las reparaciones leves requieren <strong>mínimo 2 minutos</strong> de roleplay.</li>
+            <li>Las reparaciones medias requieren <strong>mínimo 5 minutos</strong> de roleplay.</li>
+            <li>Las reparaciones graves requieren <strong>mínimo 10 minutos</strong> de roleplay.</li>
+            <li>Debes usar <strong>herramientas IC</strong> (/me agarra la llave inglesa y ajusta el tornillo).</li>
+            <li>Está <span class="highlight-no">prohibido</span> reparar un vehículo en medio de una persecución o tiroteo activo.</li>
+            <li>Si el cliente se va durante la reparación, puedes cobrar el <strong>diagnóstico</strong> igualmente.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">7. Vehículos Robados o Sospechosos</h2>
+            <ul class="norma-list">
+            <li>Si un cliente trae un vehículo <strong>sin matrícula o con matrícula alterada</strong>, debes notificar a la policía IC.</li>
+            <li>Está <span class="highlight-no">prohibido</span> reparar vehículos que claramente son producto de un robo reciente.</li>
+            <li>Puedes pedir al cliente la <strong>documentación del vehículo</strong> (/do Muestra el permiso de circulación).</li>
+            <li>Si el cliente se niega a mostrar documentos, puedes <strong>negar el servicio</strong> y llamar a la policía.</li>
+            <li>Los mecánicos que colaboren con criminales serán <strong>sancionados IC y OOC</strong>.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">8. Zona del Taller</h2>
+            <ul class="norma-list">
+            <li>El taller y sus alrededores (30m) son considerados <strong>zona segura</strong> durante el horario laboral.</li>
+            <li>Está <span class="highlight-no">prohibido</span> realizar rol agresivo dentro del taller (robos, secuestros, tiroteos).</li>
+            <li>Los mecánicos pueden defenderse si son <strong>atacados directamente</strong>, pero deben priorizar llamar a la policía.</li>
+            <li>Está <span class="highlight-no">prohibido</span> usar el taller como refugio durante una persecución si no eres cliente.</li>
+            <li>Los vehículos estacionados en el taller son <strong>responsabilidad del dueño</strong>, no del mecánico.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">9. Servicio de Grúa</h2>
+            <ul class="norma-list">
+            <li>La grúa solo puede ser usada para <strong>vehículos accidentados, abandonados o mal estacionados</strong>.</li>
+            <li>Está <span class="highlight-no">prohibido</span> usar la grúa para <strong>secuestrar vehículos sin motivo IC</strong>.</li>
+            <li>Antes de remolcar un vehículo, debes intentar <strong>contactar al dueño</strong> (/do Hay un número de contacto en el parabrisas).</li>
+            <li>Los vehículos abandonados por más de <strong>30 minutos reales</strong> pueden ser remolcados al depósito.</li>
+            <li>El depósito cobra una <strong>tarifa de liberación</strong> de $3,000 - $8,000 según el tiempo de estancia.</li>
+            <li>Está <span class="highlight-no">prohibido</span> retener vehículos de emergencia (policía, EMS, bomberos) sin autorización.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">10. Tuneo y Personalización</h2>
+            <ul class="norma-list">
+            <li>El tuneo debe ser <strong>realista</strong>. No se permiten modificaciones físicamente imposibles.</li>
+            <li>Las modificaciones de motor deben estar <strong>justificadas IC</strong> (piezas compradas, instalación profesional).</li>
+            <li>Está <span class="highlight-no">prohibido</span> instalar <strong>blindaje militar</strong> o niveles de protección excesivos.</li>
+            <li>Las modificaciones de color deben ser <strong>notificadas al DMV (Registro Vehicular)</strong> IC.</li>
+            <li>El límite máximo de tuneo por vehículo es de <strong>$50,000</strong> en modificaciones (para evitar abuso económico).</li>
+            <li>Está <span class="highlight-no">prohibido</span> modificar vehículos oficiales sin autorización de la facción correspondiente.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">11. Corrupción y Colusión</h2>
+            <ul class="norma-list">
+            <li>La corrupción mecánica debe ser <strong>extremadamente discreta</strong> y 100% IC.</li>
+            <li>Está <span class="highlight-no">prohibido</span> instalar rastreadores, explosivos o armas en vehículos sin rol previo aprobado.</li>
+            <li>Está <span class="highlight-no">prohibido</span> colaborar con organizaciones criminales OOC (metagaming).</li>
+            <li>Si un mecánico es descubierto colaborando con criminales, enfrentará <strong>despido IC + sanción OOC</strong>.</li>
+            <li>El staff debe aprobar cualquier corrupción mecánica a gran escala.</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">12. Horarios y Turnos</h2>
+            <ul class="norma-list">
+            <li>Los talleres oficiales operan de <strong>8:00 a 20:00</strong> (hora del servidor).</li>
+            <li>Debe haber <strong>mínimo 2 mecánicos</strong> en turno durante horario laboral.</li>
+            <li>Los mecánicos deben fichar su <strong>entrada y salida</strong> (/me ficha entrada en el sistema).</li>
+            <li>Está <span class="highlight-no">prohibido</span> abandonar el taller sin cerrar el turno o notificar al jefe.</li>
+            <li>Los mecánicos pueden tener <strong>turnos de guardia</strong> para emergencias fuera de horario (con autorización).</li>
+            </ul>
+        </div>
+
+        <div class="norma-section">
+            <h2 class="section-heading">13. Sanciones</h2>
+            <div class="sanciones-table">
+            <div class="sancion-row header">
+                <span>Falta</span>
+                <span>Primera vez</span>
+                <span>Reincidencia</span>
+            </div>
+            <div class="sancion-row"><span>Ejercer sin ser mecánico oficial</span><span>Jail 60min + advertencia</span><span>Baneo 3 días</span></div>
+            <div class="sancion-row"><span>Reparación sin roleplay</span><span>Advertencia + jail 15min</span><span>Despido IC</span></div>
+            <div class="sancion-row"><span>Modificaciones ilegales</span><span>Despido IC + jail 30min</span><span>Baneo 7 días</span></div>
+            <div class="sancion-row"><span>Colusión con criminales</span><span>Despido IC + baneo 7 días</span><span>Baneo permanente</span></div>
+            <div class="sancion-row"><span>Abuso de precios</span><span>Advertencia + devolución</span><span>Despido IC</span></div>
+            <div class="sancion-row"><span>Reparar vehículos robados</span><span>Jail 30min + advertencia</span><span>Despido IC + baneo 5 días</span></div>
+            <div class="sancion-row"><span>Uso ilegal de grúa</span><span>Jail 45min + advertencia</span><span>Despido IC + baneo 3 días</span></div>
+            <div class="sancion-row"><span>Abandono de turno</span><span>Advertencia</span><span>Despido IC</span></div>
+            <div class="sancion-row"><span>Metagaming como mecánico</span><span>Baneo 14 días</span><span>Baneo permanente</span></div>
+            </div>
+        </div>
+
+        <div class="norma-footer">
+            <p><i class="fas fa-exclamation-triangle"></i> Los mecánicos mantienen la ciudad en movimiento. Respeta tu trabajo y el de tus compañeros.</p>
+            <p>Última revisión: 20 de mayo de 2026 | HoneyLife RP Staff</p>
+        </div>
+        </div>
+
+    </main>
+  </div>
+</section>
+
+<!-- ========== SECCIÓN FAQ ========== -->
+<section id="faq" class="content-section">
+  <div class="faq-wrapper">
+
+    <!-- Header FAQ -->
+    <div class="faq-header">
+      <div class="faq-icon">❓</div>
+      <h1>Preguntas Frecuentes</h1>
+      <p>Encuentra respuestas a las dudas más comunes sobre el servidor</p>
+    </div>
+
+    <!-- Filtros de categoría -->
+    <div class="faq-filters">
+      <button class="filter-btn active" data-filter="all">Todas</button>
+      <button class="filter-btn" data-filter="economia">Economía</button>
+      <button class="filter-btn" data-filter="general">General</button>
+      <button class="filter-btn" data-filter="roleplay">Roleplay</button>
+      <button class="filter-btn" data-filter="tienda">Tienda</button>
+    </div>
+
+    <!-- Buscador -->
+    <div class="faq-search-box">
+      <i class="fas fa-search"></i>
+      <input type="text" id="faqSearch" placeholder="Buscar pregunta...">
+    </div>
+
+    <!-- Acordeón de preguntas -->
+    <div class="faq-accordion">
+
+      <!-- GENERAL -->
+      <div class="faq-item" data-category="general">
+        <div class="faq-question">
+          <span>¿Cómo me conecto al servidor?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Para conectarte a <strong>HoneyLife RP</strong> necesitas tener una copia original de <strong>GTA V</strong> y el cliente de <strong>FiveM</strong>. Una vez abierto FiveM, puedes pulsar la tecla <code>F8</code>, escribir <code>connect honeyliferp.es</code> y pulsar Enter. También puedes buscar "HoneyLife RP" en el buscador de la lupa.</p>
+          <p>Recuerda revisar que tienes Discord abierto ya que lo usamos para la conexión y verificación.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="general">
+        <div class="faq-question">
+          <span>¿Hay Whitelist para entrar?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Actualmente el servidor es <strong>sin Whitelist (Acceso Libre)</strong> para los trabajos comunes y la ciudadanía civil.</p>
+          <p>Sin embargo, deberás superar un proceso de postulación y Whitelist interna si deseas pertenecer a roles oficiales como <strong>Policía (LSPD), EMS, Mecánicos</strong> o <strong>organizaciones criminales aprobadas</strong>.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="general">
+        <div class="faq-question">
+          <span>¿Cuáles son los requisitos mínimos para jugar?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <ul class="norma-list">
+            <li><strong>GTA V</strong> comprado legalmente (Steam, Epic Games o Rockstar).</li>
+            <li><strong>FiveM</strong> actualizado a la última versión.</li>
+            <li><strong>Discord</strong> con micrófono funcional (obligatorio para roleplay de voz).</li>
+            <li>Conexión estable a internet (mínimo 10 Mbps).</li>
+            <li>Edad mínima recomendada: <strong>16 años</strong>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="general">
+        <div class="faq-question">
+          <span>¿Cómo puedo reportar un bug o problema técnico?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Puedes reportar bugs a través de los siguientes canales:</p>
+          <ul class="norma-list">
+            <li><strong>In-game:</strong> Usa el comando <code>/report [descripción]</code> para reportes urgentes.</li>
+            <li><strong>Discord:</strong> Abre un ticket en el canal <code>#🎫-soporte</code>.</li>
+            <li><strong>Foro:</strong> Publica en la sección "Bugs y Sugerencias" con capturas de pantalla si es posible.</li>
+          </ul>
+          <p>Intenta incluir la mayor información posible: hora del incidente, qué estabas haciendo, mensajes de error, etc.</p>
+        </div>
+      </div>
+
+      <!-- ECONOMÍA -->
+      <div class="faq-item" data-category="economia">
+        <div class="faq-question">
+          <span>¿Cómo gano dinero en el servidor?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Existen múltiples formas de generar ingresos en HoneyLife RP:</p>
+          <ul class="norma-list">
+            <li><strong>Trabajos legales:</strong> Camionero, pescador, minero, basurero, taxista, repartidor, etc.</li>
+            <li><strong>Trabajos oficiales:</strong> Policía, EMS, Mecánico (mejor salario pero requieren Whitelist).</li>
+            <li><strong>Negocios propios:</strong> Abre tu local comercial (tienda, bar, restaurante).</li>
+            <li><strong>Rol ilegal:</strong> Venta de drogas, robos a bancos, atracos (riesgo alto, recompensa alta).</li>
+            <li><strong>Misiones y eventos:</strong> Participa en eventos organizados por el staff para ganar premios.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="economia">
+        <div class="faq-question">
+          <span>¿Cuánto cuesta abrir un negocio?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Los costos varían según el tipo de local y la zona:</p>
+          <ul class="norma-list">
+            <li><strong>Alquiler mensual:</strong> $10,000 - $50,000 según ubicación.</li>
+            <li><strong>Compra del local:</strong> $100,000 - $500,000 (solo en zonas específicas).</li>
+            <li><strong>Licencia comercial:</strong> $5,000 (pago único).</li>
+            <li><strong>Stock inicial:</strong> $5,000 - $20,000 según el tipo de negocio.</li>
+          </ul>
+          <p>Recuerda que necesitas <strong>mínimo 20 horas jugadas</strong> para solicitar un local.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="economia">
+        <div class="faq-question">
+          <span>¿Puedo donar o comprar dinero IC con dinero real?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p><strong>No.</strong> HoneyLife RP es un servidor <strong>strictamente NO pay-to-win</strong>. Está <span class="highlight-no">prohibido</span> comprar dinero IC, vehículos, armas o ventajas con dinero real.</p>
+          <p>Lo que sí puedes adquirir en la tienda oficial:</p>
+          <ul class="norma-list">
+            <li>Cosméticos y skins exclusivas.</li>
+            <li>Accesorios de vehículos estéticos (no mejoras de rendimiento).</li>
+            <li>Emotes y animaciones exclusivas.</li>
+          </ul>
+          <p>Todo lo relacionado con economía, armas y ventajas de gameplay debe obtenerse <strong>100% IC</strong>.</p>
+        </div>
+      </div>
+
+      <!-- ROLEPLAY -->
+      <div class="faq-item" data-category="roleplay">
+        <div class="faq-question">
+          <span>¿Qué es el Valorar Vida y por qué es importante?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>El <strong>Valorar Vida (VV)</strong> es la regla más fundamental del roleplay. Significa que debes actuar como lo harías en la vida real si tu vida estuviera en peligro.</p>
+          <ul class="norma-list">
+            <li>Si tienes un arma en la cabeza, <strong>coopera</strong>. No saques tu arma.</li>
+            <li>Si estás en desventaja numérica grave (1 vs 4), <strong>ríndete</strong>.</li>
+            <li>No realices acciones suicidas sin motivo de rol previo.</li>
+            <li>El miedo debe ser interpretado correctamente ante situaciones de peligro extremo.</li>
+          </ul>
+          <p>Incumplir esta regla puede resultar en <strong>sanciones severas</strong> incluyendo baneo permanente.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="roleplay">
+        <div class="faq-question">
+          <span>¿Qué es el Metagaming (MG) y cómo evitarlo?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>El <strong>Metagaming</strong> es usar información obtenida <strong>fuera del juego</strong> (Discord, streams, chats OOC) dentro del personaje (IC).</p>
+          <p>Ejemplos comunes de metagaming:</p>
+          <ul class="norma-list">
+            <li>Ver un stream de otro jugador y usar esa información IC.</li>
+            <li>Compartir ubicaciones por Discord mientras juegas.</li>
+            <li>Usar información de foros o wikis sin haberla descubierto IC.</li>
+            <li>Reconocer a alguien por su voz OOC cuando tu personaje nunca lo ha conocido.</li>
+          </ul>
+          <p><strong>Consejo:</strong> Si no lo sabes IC, no lo uses. Cuando dudes, pregunta: "¿Mi personaje realmente sabría esto?"</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="roleplay">
+        <div class="faq-question">
+          <span>¿Puedo cambiar de personaje o crear uno nuevo?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Sí, puedes tener <strong>múltiples personajes</strong>, pero con ciertas reglas:</p>
+          <ul class="norma-list">
+            <li>Máximo <strong>3 personajes</strong> por cuenta.</li>
+            <li>Cada personaje debe tener una <strong>historia distinta</strong> y no pueden compartir información entre ellos.</li>
+            <li>Si un personaje muere permanentemente (PK), puedes crear uno nuevo después de <strong>24 horas reales</strong>.</li>
+            <li>Está <span class="highlight-no">prohibido</span> usar personajes alternos para evadir sanciones o vengarse.</li>
+            <li>Los personajes deben tener <strong>nombres realistas</strong> (no Xx_DarkSnip3r_xX).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="roleplay">
+        <div class="faq-question">
+          <span>¿Qué pasa si me matan en el servidor?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Cuando tu personaje "muere" (respawn o atención médica):</p>
+          <ul class="norma-list">
+            <li><strong>Olvidas los últimos 30 minutos</strong> de memoria IC (incluyendo quién te mató y por qué).</li>
+            <li>Está <span class="highlight-no">prohibido</span> buscar venganza del jugador que te mató (<strong>Revenge Kill</strong>).</li>
+            <li>Debes continuar tu roleplay como si nada hubiera pasado (amnesia).</li>
+            <li>Si mueres en un rol agresivo, pierdes <strong>todos los objetos que llevabas</strong> (arma, dinero, drogas).</li>
+            <li>En caso de <strong>muerte permanente (PK)</strong> acordada por el staff, el personaje se elimina definitivamente.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="roleplay">
+        <div class="faq-question">
+          <span>¿Cómo funciona el sistema de facciones (Policía, EMS, Mecánicos)?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Las facciones oficiales son el pilar del servidor y requieren un proceso de ingreso:</p>
+          <ul class="norma-list">
+            <li><strong>Policía (LSPD):</strong> Postulación en Discord + entrevista IC + entrenamiento de 1 semana.</li>
+            <li><strong>EMS:</strong> Postulación + prueba médica IC + certificación de primeros auxilios.</li>
+            <li><strong>Mecánicos:</strong> Postulación + prueba técnica IC + periodo de aprendiz.</li>
+          </ul>
+          <p>Requisitos generales para facciones:</p>
+          <ul class="norma-list">
+            <li>Mínimo <strong>30 horas jugadas</strong> en el servidor.</li>
+            <li>Historial limpio de sanciones graves (DM, MG, etc.).</li>
+            <li>Actividad mínima de <strong>10 horas semanales</strong> una vez aceptado.</li>
+            <li>Cumplimiento estricto de la normativa específica de cada facción.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TIENDA -->
+      <div class="faq-item" data-category="tienda">
+        <div class="faq-question">
+          <span>¿Qué puedo comprar en la tienda oficial?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>La tienda oficial ofrece productos <strong>puramente cosméticos</strong> que no afectan el balance del juego:</p>
+          <ul class="norma-list">
+            <li><strong>Skins y ropa exclusiva:</strong> Atuendos personalizados para tu personaje.</li>
+            <li><strong>Emotes y animaciones:</strong> Bailes, gestos, poses especiales.</li>
+            <li><strong>Títulos y badges:</strong> Identificadores visuales personalizados.</li>
+            <li><strong>VIP:</strong> Beneficios cosméticos y de conveniencia (sin ventajas de gameplay).</li>
+          </ul>
+          <p><strong>Importante:</strong> Nada de lo que compres en la tienda otorga ventajas de combate, economía o rol agresivo.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="tienda">
+        <div class="faq-question">
+          <span>¿Cómo funciona el sistema VIP?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>El sistema VIP ofrece beneficios de <strong>calidad de vida</strong> sin afectar el balance:</p>
+          <ul class="norma-list">
+            <li><strong>VIP Bronce ($5/mes):</strong> Badge exclusivo, prioridad en cola.</li>
+            <li><strong>VIP Plata ($10/mes):</strong> Todo lo anterior, 1 skin exclusiva, acceso a canal VIP Discord.</li>
+            <li><strong>VIP Oro ($20/mes):</strong> Todo lo anterior, 2 skins, vehículo cosmético exclusivo, soporte prioritario.</li>
+          </ul>
+          <p><strong>Beneficios que NUNCA incluye el VIP:</strong></p>
+          <ul class="norma-list">
+            <li>Dinero IC, armas, drogas o items de gameplay.</li>
+            <li>Acceso a facciones sin proceso de postulación.</li>
+            <li>Inmunidad a sanciones o reglas del servidor.</li>
+            <li>Ventajas en combate o economía.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="tienda">
+        <div class="faq-question">
+          <span>¿Puedo solicitar un reembolso?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>La política de reembolsos es la siguiente:</p>
+          <ul class="norma-list">
+            <li><strong>Reembolsos aceptados:</strong> Solo en caso de compra duplicada por error técnico verificado.</li>
+            <li><strong>Plazo:</strong> Debes solicitarlo dentro de las <strong>48 horas</strong> posteriores a la compra.</li>
+            <li><strong>Proceso:</strong> Abre un ticket en Discord con captura del recibo y explicación.</li>
+            <li><strong>No reembolsables:</strong> Compras realizadas hace más de 48h, beneficios ya utilizados, o compras por impulso.</li>
+          </ul>
+          <p>El staff se reserva el derecho de evaluar cada caso individualmente.</p>
+        </div>
+      </div>
+
+      <!-- ECONOMÍA EXTRA -->
+      <div class="faq-item" data-category="economia">
+        <div class="faq-question">
+          <span>¿Cómo funciona el sistema de impuestos?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>El sistema de impuestos mantiene la economía equilibrada:</p>
+          <ul class="norma-list">
+            <li><strong>Impuesto sobre la renta:</strong> 5% de tus ganancias semanales (automático).</li>
+            <li><strong>Impuesto de propiedad:</strong> $500 - $2,000 mensuales según el tipo de vivienda.</li>
+            <li><strong>Impuesto comercial:</strong> 10% de las ganancias de tu negocio (semana).</li>
+            <li><strong>Multas no pagadas:</strong> Se acumulan intereses del 2% diario.</li>
+          </ul>
+          <p>Los impuestos se destinan a <strong>eventos del servidor, premios y mantenimiento económico</strong>.</p>
+        </div>
+      </div>
+
+      <!-- GENERAL EXTRA -->
+      <div class="faq-item" data-category="general">
+        <div class="faq-question">
+          <span>¿Dónde puedo encontrar el mapa de la ciudad?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Puedes acceder al mapa interactivo de HoneyLife RP de varias formas:</p>
+          <ul class="norma-list">
+            <li><strong>In-game:</strong> Presiona <code>M</code> para abrir el mapa básico.</li>
+            <li><strong>Web:</strong> Visita <code>mapa.honeyliferp.es</code> para el mapa interactivo completo con ubicaciones de negocios, zonas seguras y puntos de interés.</li>
+            <li><strong>App móvil:</strong> Disponible para miembros VIP (próximamente).</li>
+          </ul>
+          <p>El mapa muestra: talleres mecánicos, hospitales, comisarías, tiendas, zonas de trabajo y zonas calientes.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-category="general">
+        <div class="faq-question">
+          <span>¿Cómo contacto al staff en caso de emergencia?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Para contactar al staff urgentemente:</p>
+          <ul class="norma-list">
+            <li><strong>In-game:</strong> Usa <code>/ayuda [motivo]</code> para llamar a un administrador.</li>
+            <li><strong>Discord:</strong> Menciona <code>@Staff</code> en el canal de emergencias (solo para situaciones graves).</li>
+            <li><strong>Ticket:</strong> Abre un ticket en <code>#🎫-soporte</code> para casos no urgentes.</li>
+          </ul>
+          <p><strong>NO abuses</strong> de los canales de emergencia. Usa /ayuda solo para:</p>
+          <ul class="norma-list">
+            <li>Bugs que impiden jugar.</li>
+            <li>Cheats o hacks detectados.</li>
+            <li>Comportamiento tóxico grave en el momento.</li>
+            <li>Problemas técnicos que requieren intervención inmediata.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer FAQ -->
+    <div class="faq-footer">
+      <p>¿No encontraste lo que buscabas?</p>
+      <a href="https://discord.gg/7Mu2HpHCRe" class="faq-contact-btn">
+        <i class="fab fa-discord"></i> Abrir ticket en Discord
+      </a>
+    </div>
+
+  </div>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-col footer-brand">
+        <img src="LOGO-HONEY-LIFE-2K25_FINAL-OFICIAL.png" alt="HoneyLife RP" class="footer-logo">
+        <p>La experiencia roleplay que estabas buscando.</p>
+      </div>
+      <div class="footer-col">
+        <h4>NAVEGACIÓN</h4>
+        <ul>
+          <li><a href="#inicio" class="footer-nav" data-section="inicio">Inicio</a></li>
+          <li><a href="#normativa" class="footer-nav" data-section="normativa">Normativa</a></li>
+          <li><a href="#faq" class="footer-nav" data-section="faq">FAQ</a></li>
+          <li><a href="#galeria" class="footer-nav" data-section="galeria">Galería</a></li>
+          <li><a href="#guia" class="footer-nav" data-section="guia">Guía de Inicio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>LEGAL</h4>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>REDES SOCIALES</h4>
+        <ul>
+          <li><a href="https://www.tiktok.com/@honeyliferp1"><i class="fab fa-tiktok"></i> Tiktok</a></li>
+          <li><a href="#"><i class="fas fa-store"></i> Tienda</a></li>
+          <li><a href="https://discord.gg/7Mu2HpHCRe"><i class="fab fa-discord"></i> Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 HoneyLife RP. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</section>
+
+<!-- ========== SECCIONES VACÍAS ========== -->
+
+<section id="galeria" class="content-section">
+  <div class="coming-soon"><h1>Galería</h1><p>Próximamente...</p></div>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-col footer-brand">
+        <img src="LOGO-HONEY-LIFE-2K25_FINAL-OFICIAL.png" alt="HoneyLife RP" class="footer-logo">
+        <p>La experiencia roleplay que estabas buscando.</p>
+      </div>
+      <div class="footer-col">
+        <h4>NAVEGACIÓN</h4>
+        <ul>
+          <li><a href="#inicio" class="footer-nav" data-section="inicio">Inicio</a></li>
+          <li><a href="#normativa" class="footer-nav" data-section="normativa">Normativa</a></li>
+          <li><a href="#faq" class="footer-nav" data-section="faq">FAQ</a></li>
+          <li><a href="#galeria" class="footer-nav" data-section="galeria">Galería</a></li>
+          <li><a href="#guia" class="footer-nav" data-section="guia">Guía de Inicio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>LEGAL</h4>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>REDES SOCIALES</h4>
+        <ul>
+          <li><a href="https://www.tiktok.com/@honeyliferp1"><i class="fab fa-tiktok"></i> Tiktok</a></li>
+          <li><a href="#"><i class="fas fa-store"></i> Tienda</a></li>
+          <li><a href="https://discord.gg/ZAd4aFq5rV"><i class="fab fa-discord"></i> Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 HoneyLife RP. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</section>
+
+<!-- ========== SECCIÓN GUÍA ========== -->
+<section id="guia" class="content-section">
+  <div class="guia-wrapper">
+
+    <!-- Header Guía -->
+    <div class="guia-header">
+      <p class="guia-label">INTERACCIÓN</p>
+      <h1>Controles del <span>Servidor</span></h1>
+      <p class="guia-subtitle">Pasa el ratón por encima de las teclas resaltadas para ver las acciones interactivas que puedes realizar dentro del servidor.</p>
+    </div>
+
+    <!-- Teclado Interactivo -->
+    <div class="keyboard-container">
+      <div class="keyboard">
+
+        <!-- Fila 1: Esc y F1-F12 -->
+        <div class="keyboard-row">
+          <div class="key" data-tooltip="&lt;strong&gt;Abrir Menú / Pausa&lt;/strong&gt;&lt;br&gt;Accede al menú principal del juego y opciones de configuración">
+            <span class="key-label">Esc</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Abrir Teléfono&lt;/strong&gt;&lt;br&gt;Accede a tu móvil IC: mensajes, llamadas, cámara, apps">
+            <span class="key-label">F1</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Abrir Inventario&lt;/strong&gt;&lt;br&gt;Gestiona tus objetos, armas, ropa y documentos">
+            <span class="key-label">F2</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Menú de Animaciones&lt;/strong&gt;&lt;br&gt;Accede a emotes, bailes, gestos y poses">
+            <span class="key-label">F3</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Mapa Interactivo&lt;/strong&gt;&lt;br&gt;Abre el mapa de la ciudad con ubicaciones">
+            <span class="key-label">F4</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key active-key" data-tooltip="&lt;strong&gt;Menú Personal&lt;/strong&gt;&lt;br&gt;Configuración de personaje, estadísticas y preferencias">
+            <span class="key-label">F5</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Acciones de Trabajo&lt;/strong&gt;&lt;br&gt;Menú específico de tu trabajo actual">
+            <span class="key-label">F6</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Acciones Criminales&lt;/strong&gt;&lt;br&gt;Menú de actividades ilegales (si perteneces a una organización)">
+            <span class="key-label">F7</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Menú de Peds&lt;/strong&gt;&lt;br&gt;Gestión de personajes NPC y modelos">
+            <span class="key-label">F9</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Menú de Ropa&lt;/strong&gt;&lt;br&gt;Cambia tu atuendo, accesorios y estilo">
+            <span class="key-label">F10</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Reportar Bug&lt;/strong&gt;&lt;br&gt;Envía un reporte al staff sobre errores o jugadores">
+            <span class="key-label">F11</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Captura de Pantalla&lt;/strong&gt;&lt;br&gt;Toma una foto del juego">
+            <span class="key-label">F12</span>
+            <span class="key-dot"></span>
+          </div>
+        </div>
+
+        <!-- Fila 2: Números 1-5 -->
+        <div class="keyboard-row">
+          <div class="key" data-tooltip="&lt;strong&gt;Usar Item Slot 1&lt;/strong&gt;&lt;br&gt;Utiliza el objeto asignado al slot 1 del inventario rápido">
+            <span class="key-label">1</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Usar Item Slot 2&lt;/strong&gt;&lt;br&gt;Utiliza el objeto asignado al slot 2 del inventario rápido">
+            <span class="key-label">2</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Usar Item Slot 3&lt;/strong&gt;&lt;br&gt;Utiliza el objeto asignado al slot 3 del inventario rápido">
+            <span class="key-label">3</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Usar Item Slot 4&lt;/strong&gt;&lt;br&gt;Utiliza el objeto asignado al slot 4 del inventario rápido">
+            <span class="key-label">4</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key active-key" data-tooltip="&lt;strong&gt;Usar Item Slot 5&lt;/strong&gt;&lt;br&gt;Utiliza el objeto asignado al slot 5 del inventario rápido">
+            <span class="key-label">5</span>
+            <span class="key-dot"></span>
+          </div>
+        </div>
+
+        <!-- Fila 3: Tab, Q-U -->
+        <div class="keyboard-row">
+          <div class="key key-wide" data-tooltip="&lt;strong&gt;Inventario Rápido&lt;/strong&gt;&lt;br&gt;Acceso rápido a tu inventario sin abrir el menú completo">
+            <span class="key-label">Tab</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Cubrirse&lt;/strong&gt;&lt;br&gt;Agáchate detrás de cobertura para protegerte">
+            <span class="key-label">Q</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Movimiento&lt;/strong&gt;&lt;br&gt;Avanzar hacia adelante">
+            <span class="key-label">W</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Movimiento&lt;/strong&gt;&lt;br&gt;Moverse hacia la izquierda">
+            <span class="key-label">A</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Movimiento&lt;/strong&gt;&lt;br&gt;Retroceder">
+            <span class="key-label">S</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Movimiento&lt;/strong&gt;&lt;br&gt;Moverse hacia la derecha">
+            <span class="key-label">D</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Interactuar&lt;/strong&gt;&lt;br&gt;Interactúa con objetos, puertas, NPCs y jugadores cercanos">
+            <span class="key-label">E</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Recargar Arma&lt;/strong&gt;&lt;br&gt;Recarga el arma que llevas equipada">
+            <span class="key-label">R</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Abrir Chat&lt;/strong&gt;&lt;br&gt;Abre el chat de texto para escribir mensajes">
+            <span class="key-label">T</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Abrir/Cerrar Coche&lt;/strong&gt;&lt;br&gt;Bloquea o desbloquea tu vehículo">
+            <span class="key-label">U</span>
+            <span class="key-dot"></span>
+          </div>
+        </div>
+
+        <!-- Fila 4: P, F, G, J + otras -->
+        <div class="keyboard-row">
+          <div class="key" data-tooltip="&lt;strong&gt;Abrir Mapa&lt;/strong&gt;&lt;br&gt;Mapa completo de Los Santos con puntos de interés">
+            <span class="key-label">P</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Subirse a Vehículo&lt;/strong&gt;&lt;br&gt;Entra como pasajero o conductor al vehículo más cercano">
+            <span class="key-label">F</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Cachear&lt;/strong&gt;&lt;br&gt;Revisa los bolsillos de un jugador cercano (con rol previo)">
+            <span class="key-label">G</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Sentarse / Apoyarse&lt;/strong&gt;&lt;br&gt;Siéntate en sillas, bancos o apóyate en paredes">
+            <span class="key-label">J</span>
+            <span class="key-dot"></span>
+          </div>
+        </div>
+
+        <!-- Fila 5: Shift, X, C, V, B, N -->
+        <div class="keyboard-row">
+          <div class="key key-wide" data-tooltip="&lt;strong&gt;Correr / Sprint&lt;/strong&gt;&lt;br&gt;Mantén presionado para correr más rápido">
+            <span class="key-label">Shift</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Levantar las Manos&lt;/strong&gt;&lt;br&gt;Levanta las manos en señal de rendición o saludo">
+            <span class="key-label">X</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Mirar Hacia Atrás&lt;/strong&gt;&lt;br&gt;Gira la cámara 180° para ver detrás de ti">
+            <span class="key-label">C</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Rango de Visión&lt;/strong&gt;&lt;br&gt;Cambia el campo de visión y distancia de renderizado">
+            <span class="key-label">V</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Apuntar con Dedo / Cinturón&lt;/strong&gt;&lt;br&gt;Señala a alguien o ponte/quita el cinturón de seguridad">
+            <span class="key-label">B</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Hablar (Push to Talk)&lt;/strong&gt;&lt;br&gt;Mantén presionado para hablar por voz proximidad">
+            <span class="key-label">N</span>
+            <span class="key-dot"></span>
+          </div>
+        </div>
+
+        <!-- Fila 6: Ctrl, Alt, Space -->
+        <div class="keyboard-row">
+          <div class="key key-wide" data-tooltip="&lt;strong&gt;Agacharse / Modo Sigilo&lt;/strong&gt;&lt;br&gt;Agáchate para ser más sigiloso o pasar por espacios bajos">
+            <span class="key-label">Ctrl</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key" data-tooltip="&lt;strong&gt;Hablar por Radio&lt;/strong&gt;&lt;br&gt;Mantén presionado para comunicarte por radio (si tienes una)">
+            <span class="key-label">Alt</span>
+            <span class="key-dot"></span>
+          </div>
+          <div class="key key-space" data-tooltip="&lt;strong&gt;Saltar / Handbrake&lt;/strong&gt;&lt;br&gt;Salta a pie o frena de emergencia en vehículo">
+            <span class="key-label">Space</span>
+            <span class="key-dot"></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Leyenda -->
+    <div class="keyboard-legend">
+      <div class="legend-item">
+        <span class="legend-dot"></span>
+        <span>Teclas con acciones interactivas</span>
+      </div>
+      <div class="legend-item">
+        <span class="legend-key">F5</span>
+        <span>Tecla activa / Seleccionada</span>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-col footer-brand">
+        <img src="LOGO-HONEY-LIFE-2K25_FINAL-OFICIAL.png" alt="HoneyLife RP" class="footer-logo">
+        <p>La experiencia roleplay que estabas buscando.</p>
+      </div>
+      <div class="footer-col">
+        <h4>NAVEGACIÓN</h4>
+        <ul>
+          <li><a href="#inicio" class="footer-nav" data-section="inicio">Inicio</a></li>
+          <li><a href="#normativa" class="footer-nav" data-section="normativa">Normativa</a></li>
+          <li><a href="#faq" class="footer-nav" data-section="faq">FAQ</a></li>
+          <li><a href="#galeria" class="footer-nav" data-section="galeria">Galería</a></li>
+          <li><a href="#guia" class="footer-nav" data-section="guia">Guía de Inicio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>LEGAL</h4>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>REDES SOCIALES</h4>
+        <ul>
+          <li><a href="https://www.tiktok.com/@honeyliferp1"><i class="fab fa-tiktok"></i> Tiktok</a></li>
+          <li><a href="#"><i class="fas fa-store"></i> Tienda</a></li>
+          <li><a href="https://discord.gg/ZAd4aFq5rV"><i class="fab fa-discord"></i> Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 HoneyLife RP. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</section>
+
+<script src="script.js"></script>
+<script src="dynamic.js"></script>
+</body>
+</html>
